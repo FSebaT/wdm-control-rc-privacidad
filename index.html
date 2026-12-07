@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidad — WDM Control RC</title>
+<meta name="description" content="Política de Privacidad de la aplicación Android WDM Control RC, de World Developers Maker (WDM).">
+<style>
+  body { margin: 0; background: #f5f7fa; color: #1c2530; font: 17px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 40px 20px 64px; background: #fff; }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 20px; color: #0b3a66; }
+  h2 { font-size: 1.2rem; line-height: 1.3; margin: 36px 0 8px; color: #0b3a66; }
+  .datos { margin: 0; padding: 16px 0; border-top: 1px solid #d8dfe7; border-bottom: 1px solid #d8dfe7; }
+  .datos p { margin: 4px 0; }
+  li { margin-bottom: 12px; }
+  a { color: #0b5cad; }
+  code { font-size: .88em; overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Política de Privacidad — WDM Control RC</h1>
+
+  <div class="datos">
+    <p><strong>Última actualización:</strong> diciembre de 2026</p>
+    <p><strong>Desarrollador / Responsable:</strong> World Developers Maker (WDM) — Sebastián Tamis</p>
+    <p><strong>Aplicación:</strong> WDM Control RC (<code>com.wdm.bluetoothcontroller</code>)</p>
+    <p><strong>Contacto:</strong> <a href="mailto:sntamis@gmail.com">sntamis@gmail.com</a></p>
+  </div>
+
+  <h2>1. Resumen general</h2>
+  <p>WDM Control RC es una aplicación de control remoto diseñada para operar robots y placas electrónicas mediante conexiones locales de Bluetooth Classic y Bluetooth Low Energy (BLE).</p>
+  <p>Respetamos tu privacidad: la aplicación no recopila, almacena, vende ni transfiere datos personales a servidores externos ni a terceros. Toda la comunicación ocurre de manera directa y local entre tu dispositivo Android y el módulo Bluetooth de tu robot.</p>
+
+  <h2>2. Datos que recopilamos y procesamos</h2>
+  <ul>
+    <li><strong>Datos personales identificables:</strong> ninguno. La aplicación no solicita registro de usuario, nombre, correo electrónico, número de teléfono, fotografías, contactos ni identificadores publicitarios.</li>
+    <li><strong>Configuración local de la aplicación:</strong> las preferencias que personalizás dentro de la app (como letras o comandos asignados a botones direccionales o auxiliares y los UUID de servicio y característica BLE) se guardan únicamente de forma local en tu dispositivo, en el almacenamiento interno de la app, para mantener tu configuración entre sesiones.</li>
+    <li><strong>Telemetría y analíticas:</strong> la aplicación no integra SDK de publicidad ni herramientas de rastreo comportamental de terceros.</li>
+  </ul>
+
+  <h2>3. Permisos del dispositivo y finalidad de uso</h2>
+  <p>Para cumplir con su función técnica de conexión y control por radiofrecuencia de corto alcance, la aplicación solicita exclusivamente los siguientes permisos del sistema Android:</p>
+  <ul>
+    <li><strong>Bluetooth</strong> (<code>BLUETOOTH_SCAN</code>, <code>BLUETOOTH_CONNECT</code> y, en versiones anteriores, <code>BLUETOOTH</code> y <code>BLUETOOTH_ADMIN</code>)
+      <ul>
+        <li><strong>Finalidad:</strong> buscar dispositivos Bluetooth cercanos emparejados o disponibles (como módulos HC-05, HC-06 o placas ESP32), establecer la conexión serial o BLE y enviar los comandos de control (dirección, PWM y acciones auxiliares) en tiempo real.</li>
+        <li><strong>Uso sin rastreo de ubicación</strong> (<code>neverForLocation</code>): en Android 12 (API 31) y versiones posteriores, el permiso de escaneo Bluetooth se declara expresamente sin fines de geolocalización física.</li>
+      </ul>
+    </li>
+    <li><strong>Ubicación aproximada o precisa en Android 11 o inferior</strong> (<code>ACCESS_FINE_LOCATION</code> / <code>ACCESS_COARSE_LOCATION</code>, <code>maxSdkVersion="30"</code>)
+      <ul>
+        <li><strong>Finalidad:</strong> en versiones antiguas de Android (API 30 o anteriores), el sistema operativo exige este permiso a nivel técnico para permitir el descubrimiento de dispositivos Bluetooth cercanos. La aplicación no lee, registra ni transmite coordenadas GPS ni historial de ubicación.</li>
+      </ul>
+    </li>
+  </ul>
+
+  <h2>4. Compartición de datos con terceros</h2>
+  <p>WDM Control RC no comparte, vende, alquila ni cede información de los usuarios a empresas, anunciantes ni terceros. Los datos enviados por Bluetooth circulan exclusivamente en el enlace local entre el teléfono o tablet y el hardware receptor del usuario.</p>
+
+  <h2>5. Retención y eliminación de datos</h2>
+  <p>Dado que no almacenamos información en servidores propios ni en la nube, no retenemos datos personales tuyos.</p>
+  <p>Si deseás eliminar todas las configuraciones locales guardadas por la aplicación en tu dispositivo, podés hacerlo en cualquier momento desde Ajustes &gt; Aplicaciones &gt; WDM Control RC &gt; Almacenamiento &gt; Borrar datos, o desinstalando la aplicación.</p>
+
+  <h2>6. Privacidad de menores</h2>
+  <p>Esta aplicación es una herramienta técnica y educativa apta para público general y entornos de robótica educativa. No recopila intencionalmente datos personales de menores de edad ni de ningún usuario.</p>
+
+  <h2>7. Seguridad</h2>
+  <p>Las comunicaciones inalámbricas se realizan a través de las API oficiales de Bluetooth del sistema operativo Android. Recomendamos a los usuarios operar sus dispositivos robóticos en entornos seguros y mantener el control físico de sus equipos durante las pruebas.</p>
+
+  <h2>8. Cambios en esta Política de Privacidad</h2>
+  <p>Podemos actualizar esta Política de Privacidad ocasionalmente para reflejar mejoras técnicas o cambios normativos en Google Play. Cualquier modificación se publicará en esta misma página indicando la fecha de actualización vigente.</p>
+
+  <h2>9. Contacto</h2>
+  <p>Si tenés consultas sobre esta Política de Privacidad o sobre el funcionamiento de WDM Control RC, podés comunicarte con World Developers Maker (WDM) en <a href="mailto:sntamis@gmail.com">sntamis@gmail.com</a>.</p>
+</main>
+</body>
+</html>
